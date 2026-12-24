@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://level1/shaders/fp_lens.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://level1/textures/steel_detail.png" id="d"]
+[ext_resource type="Texture2D" path="res://level1/textures/glass.png" id="w"]
+
+[resource]
+resource_name = "fp_lens"
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/detail_tex = ExtResource("d")
+shader_parameter/drops_tex = ExtResource("w")

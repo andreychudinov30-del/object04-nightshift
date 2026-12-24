@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://level1/shaders/fp_cloth.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://characters/textures/pc/hero_jacket_albedo.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://characters/textures/pc/hero_jacket_normal.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://characters/textures/pc/hero_jacket_orm.jpg" id="4"]
+[ext_resource type="Texture2D" path="res://level1/textures/hands/canvas_detail.png" id="5"]
+[ext_resource type="Texture2D" path="res://level1/textures/hands/canvas_folds.png" id="6"]
+
+[resource]
+resource_name = "fp_sleeve"
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")
+shader_parameter/normal_tex = ExtResource("3")
+shader_parameter/orm_tex = ExtResource("4")
+shader_parameter/weave_tex = ExtResource("5")
+shader_parameter/folds_tex = ExtResource("6")

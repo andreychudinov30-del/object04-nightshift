@@ -1,0 +1,50 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://level1/shaders/ground.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://level1/textures/noise.png" id="2"]
+[ext_resource type="Texture3D" path="res://level1/map/gi_sky.png" id="3"]
+[ext_resource type="Texture3D" path="res://level1/map/gi_lamp.png" id="4"]
+[ext_resource type="Texture2D" path="res://level1/textures/mud_a.jpg" id="5"]
+[ext_resource type="Texture2D" path="res://level1/textures/mud_n.jpg" id="6"]
+[ext_resource type="Texture2D" path="res://level1/textures/mud_o.jpg" id="7"]
+[ext_resource type="Texture2D" path="res://level1/textures/lawn_a.jpg" id="8"]
+[ext_resource type="Texture2D" path="res://level1/textures/lawn_n.jpg" id="9"]
+[ext_resource type="Texture2D" path="res://level1/textures/lawn_o.jpg" id="10"]
+[ext_resource type="Texture2D" path="res://level1/textures/leaves_a.jpg" id="11"]
+[ext_resource type="Texture2D" path="res://level1/textures/leaves_n.jpg" id="12"]
+[ext_resource type="Texture2D" path="res://level1/textures/leaves_o.jpg" id="13"]
+[ext_resource type="Texture2D" path="res://level1/textures/asphalt_a.jpg" id="14"]
+[ext_resource type="Texture2D" path="res://level1/textures/asphalt_n.jpg" id="15"]
+[ext_resource type="Texture2D" path="res://level1/textures/asphalt_o.jpg" id="16"]
+[ext_resource type="Texture2D" path="res://level1/textures/cracked_a.jpg" id="17"]
+[ext_resource type="Texture2D" path="res://level1/textures/cracked_n.jpg" id="18"]
+[ext_resource type="Texture2D" path="res://level1/textures/cracked_o.jpg" id="19"]
+[ext_resource type="Texture2D" path="res://level1/map/control.png" id="20"]
+[ext_resource type="Texture2D" path="res://level1/map/height.png" id="21"]
+[ext_resource type="Texture2D" path="res://level1/map/contact.png" id="contact"]
+
+[resource]
+resource_name = "ground"
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/noise_tex = ExtResource("2")
+shader_parameter/gi_sky = ExtResource("3")
+shader_parameter/gi_lamp = ExtResource("4")
+shader_parameter/mud_a = ExtResource("5")
+shader_parameter/mud_n = ExtResource("6")
+shader_parameter/mud_o = ExtResource("7")
+shader_parameter/grass_a = ExtResource("8")
+shader_parameter/grass_n = ExtResource("9")
+shader_parameter/grass_o = ExtResource("10")
+shader_parameter/leaf_a = ExtResource("11")
+shader_parameter/leaf_n = ExtResource("12")
+shader_parameter/leaf_o = ExtResource("13")
+shader_parameter/road_a = ExtResource("14")
+shader_parameter/road_n = ExtResource("15")
+shader_parameter/road_o = ExtResource("16")
+shader_parameter/worn_a = ExtResource("17")
+shader_parameter/worn_n = ExtResource("18")
+shader_parameter/worn_o = ExtResource("19")
+shader_parameter/control_tex = ExtResource("20")
+shader_parameter/height_tex = ExtResource("21")
+shader_parameter/contact_tex = ExtResource("contact")

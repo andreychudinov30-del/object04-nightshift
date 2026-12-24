@@ -1,0 +1,26 @@
+[gd_resource type="ShaderMaterial" load_steps=8 format=3]
+
+[ext_resource type="Shader" path="res://level1/shaders/surface.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://level1/textures/plaster_a.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://level1/textures/plaster_n.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://level1/textures/plaster_o.jpg" id="4"]
+[ext_resource type="Texture2D" path="res://level1/textures/peel.png" id="5"]
+[ext_resource type="Texture3D" path="res://level1/map/gi_sky.png" id="6"]
+[ext_resource type="Texture3D" path="res://level1/map/gi_lamp.png" id="7"]
+
+[resource]
+resource_name = "tube_on"
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")
+shader_parameter/normal_tex = ExtResource("3")
+shader_parameter/orh_tex = ExtResource("4")
+shader_parameter/peel_tex = ExtResource("5")
+shader_parameter/gi_sky = ExtResource("6")
+shader_parameter/gi_lamp = ExtResource("7")
+shader_parameter/gain = 0.9
+shader_parameter/glow = Color(0.8745, 0.9490, 0.8941, 1)
+shader_parameter/glow_energy = 7.0
+shader_parameter/glow_powered = true
+shader_parameter/tile = Vector2(2.2, 2.2)
+shader_parameter/relief_depth = 0.0
