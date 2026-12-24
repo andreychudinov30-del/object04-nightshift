@@ -1,0 +1,46 @@
+name: IPA
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  ios:
+    runs-on: macos-15
+    timeout-minutes: 90
+    env:
+      VER: 4.7.2-stable
+      TPL: 4.7.2.stable
+    steps:
+      - uses: actions/checkout@v4
+      - name: Godot и шаблоны
+        run: |
+          base=https://github.com/godotengine/godot/releases/download/$VER
+          curl -fsSL -o godot.zip $base/Godot_v${VER}_macos.universal.zip
+          curl -fsSL -o tpl.tpz $base/Godot_v${VER}_export_templates.tpz
+          unzip -q godot.zip
+          dir="$HOME/Library/Application Support/Godot/export_templates/$TPL"
+          mkdir -p "$dir"
+          unzip -q -j tpl.tpz templates/ios.zip templates/version.txt -d "$dir"
+          rm tpl.tpz godot.zip
+      - name: Импорт
+        run: ./Godot.app/Contents/MacOS/Godot --headless --path . --import
+      - name: Проект Xcode
+        run: |
+          mkdir -p build/ios
+          ./Godot.app/Contents/MacOS/Godot --headless --path . --export-release iOS "$PWD/build/ios/o4.ipa"
+          ls build/ios
+      - name: Сборка без подписи
+        run: |
+          cd build/ios
+          xcodebuild -project o4.xcodeproj -scheme o4 -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath dd CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build > xcode.log 2>&1 || { grep -E "error" xcode.log | head -40; tail -40 xcode.log; exit 1; }
+          app=$(ls -d dd/Build/Products/Release-iphoneos/*.app | head -1)
+          mkdir Payload && cp -R "$app" Payload/
+          zip -qry ../../Object04.ipa Payload
+          ls -la ../../Object04.ipa
+      - name: Выложить
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "ipa-${{ github.run_number }}" Object04.ipa --title "Объект 04 для iPhone (сборка ${{ github.run_number }})" --notes "IPA без подписи: перед установкой подпишите через Sideloadly или AltStore."

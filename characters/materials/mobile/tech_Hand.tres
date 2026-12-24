@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" load_steps=5 format=3]
+
+[ext_resource type="Shader" path="res://characters/shaders/skin_mobile.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://characters/textures/mobile/tech_hand_albedo.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://characters/textures/mobile/tech_hand_normal.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://characters/textures/mobile/tech_hand_orm.jpg" id="4"]
+
+[resource]
+resource_name = "tech_Hand"
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")
+shader_parameter/normal_tex = ExtResource("3")
+shader_parameter/orm_tex = ExtResource("4")
+shader_parameter/normal_strength = 1.0
+shader_parameter/orm_packed = true
+shader_parameter/sss_strength = 0.22

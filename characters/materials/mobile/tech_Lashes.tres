@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3]
+
+[ext_resource type="Shader" path="res://characters/shaders/lash.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://characters/textures/mobile/tech_lash.png" id="2"]
+
+[resource]
+resource_name = "tech_Lashes"
+render_priority = 2
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")

@@ -1,0 +1,25 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://characters/shaders/cloth_mobile.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://characters/textures/mobile/bab_hat_albedo.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://characters/textures/mobile/bab_hat_normal.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://characters/textures/mobile/bab_hat_orm.jpg" id="4"]
+[ext_resource type="Texture2D" path="res://characters/textures/detail/detail_wool.png" id="5"]
+
+[resource]
+resource_name = "bab_Hat"
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")
+shader_parameter/normal_tex = ExtResource("3")
+shader_parameter/orm_tex = ExtResource("4")
+shader_parameter/normal_strength = 1.0
+shader_parameter/orm_packed = true
+shader_parameter/specular = 0.3
+shader_parameter/tint = Color(0.78, 0.77, 0.78, 1)
+shader_parameter/detail_tex = ExtResource("5")
+shader_parameter/detail_scale = 29.5
+shader_parameter/detail_strength = 0.45
+shader_parameter/uv_metres = 0.59
+shader_parameter/rain_repellent = 0.0
+shader_parameter/wetness = 0.0

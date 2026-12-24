@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://characters/scripts/o4_character.gd" id="1"]
+
+[node name="Hero" type="Node3D"]
+script = ExtResource("1")
+pc_model = "res://characters/hero_pc.gltf"
+mobile_model = "res://characters/hero_mobile.gltf"
+autoplay = "hero_idle"

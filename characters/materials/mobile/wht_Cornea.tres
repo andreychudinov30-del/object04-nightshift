@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+
+[ext_resource type="Shader" path="res://characters/shaders/cornea.gdshader" id="1"]
+
+[resource]
+resource_name = "wht_Cornea"
+render_priority = 1
+shader = ExtResource("1")
+

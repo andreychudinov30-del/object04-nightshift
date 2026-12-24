@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://characters/scripts/o4_fp_arms.gd" id="1"]
+
+[node name="FpArms" type="Node3D"]
+script = ExtResource("1")
+pc_model = "res://characters/fp_arms_pc.gltf"
+mobile_model = "res://characters/fp_arms_mobile.gltf"
+autoplay = "fp_idle"
