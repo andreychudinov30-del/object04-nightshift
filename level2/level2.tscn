@@ -1,0 +1,1578 @@
+[gd_scene load_steps=81 format=3]
+
+[ext_resource type="Texture2D" path="res://level2/textures/nebo.hdr" id="1"]
+[ext_resource type="PackedScene" path="res://level2/models/zemlya2.glb" id="2"]
+[ext_resource type="PackedScene" path="res://level2/map/les.scn" id="3"]
+[ext_resource type="PackedScene" path="res://level2/map/collision2.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://level2/models/stolovaya.glb" id="5"]
+[ext_resource type="Script" path="res://level1/scripts/o4_lamp.gd" id="6"]
+[ext_resource type="AudioStream" path="res://level1/sounds/dver_derevo.ogg" id="7"]
+[ext_resource type="AudioStream" path="res://level1/sounds/dver_zaperta.ogg" id="8"]
+[ext_resource type="Script" path="res://level1/scripts/o4_door.gd" id="9"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_stolovaya_vhod.glb" id="10"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_stolovaya_kuhnya.glb" id="11"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_stolovaya_kladovka.glb" id="12"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_stolovaya_zady.glb" id="13"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_stolovaya_podsobka.glb" id="14"]
+[ext_resource type="AudioStream" path="res://level1/sounds/dver_stal.ogg" id="15"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_stolovaya_holod.glb" id="16"]
+[ext_resource type="PackedScene" path="res://level2/models/medpunkt.glb" id="17"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_medpunkt_vhod.glb" id="18"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_medpunkt_vrach.glb" id="19"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_medpunkt_vanna.glb" id="20"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_medpunkt_palata1.glb" id="21"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_medpunkt_palata2.glb" id="22"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_medpunkt_izolyator.glb" id="23"]
+[ext_resource type="PackedScene" path="res://level2/models/korpus4.glb" id="24"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_korpus4_vhod.glb" id="25"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_korpus4_spalnya.glb" id="26"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_korpus4_sushilka.glb" id="27"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_korpus4_vozhat.glb" id="28"]
+[ext_resource type="PackedScene" path="res://level2/models/korpus3.glb" id="29"]
+[ext_resource type="PackedScene" path="res://level2/models/klub.glb" id="30"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_klub_vhod.glb" id="31"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_klub_zal.glb" id="32"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_klub_radiouzel.glb" id="33"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_klub_kostyum.glb" id="34"]
+[ext_resource type="PackedScene" path="res://level2/models/storozhka.glb" id="35"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_storozhka_vhod.glb" id="36"]
+[ext_resource type="PackedScene" path="res://level2/models/elling.glb" id="37"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_elling_vhod.glb" id="38"]
+[ext_resource type="PackedScene" path="res://level2/models/stanciya.glb" id="39"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_stanciya_vhod.glb" id="40"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_stanciya_dom.glb" id="41"]
+[ext_resource type="PackedScene" path="res://level2/models/dver_bereg_kalitka.glb" id="42"]
+[ext_resource type="PackedScene" path="res://level2/models/ulica.glb" id="43"]
+[ext_resource type="PackedScene" path="res://level2/models/ognyki.glb" id="44"]
+[ext_resource type="PackedScene" path="res://level2/models/elka.glb" id="45"]
+[ext_resource type="PackedScene" path="res://level2/models/statuya_idyot.glb" id="46"]
+[ext_resource type="PackedScene" path="res://level2/models/statuya_oglyanulsya.glb" id="47"]
+[ext_resource type="PackedScene" path="res://level2/models/statuya_zakryl_lico.glb" id="48"]
+[ext_resource type="PackedScene" path="res://level2/models/statuya_protyanul_ruku.glb" id="49"]
+[ext_resource type="PackedScene" path="res://level2/models/statuya_bezhit.glb" id="50"]
+[ext_resource type="PackedScene" path="res://level2/models/statuya_slushaet.glb" id="51"]
+[ext_resource type="PackedScene" path="res://level2/models/statuya_sidit.glb" id="52"]
+[ext_resource type="PackedScene" path="res://level2/models/statuya_provalilsya.glb" id="53"]
+[ext_resource type="PackedScene" path="res://level2/models/snegovik_0.glb" id="54"]
+[ext_resource type="PackedScene" path="res://level2/models/snegovik_1.glb" id="55"]
+[ext_resource type="PackedScene" path="res://level2/models/snegovik_2.glb" id="56"]
+[ext_resource type="PackedScene" path="res://level2/models/valezhnik.glb" id="57"]
+[ext_resource type="PackedScene" path="res://level1/player.tscn" id="58"]
+[ext_resource type="Script" path="res://level1/scripts/o4_film.gd" id="59"]
+[ext_resource type="Script" path="res://level1/scripts/o4_hud.gd" id="60"]
+[ext_resource type="Shader" path="res://level2/shaders/flake.gdshader" id="61"]
+[ext_resource type="PackedScene" path="res://level2/game2.tscn" id="62"]
+[ext_resource type="Script" path="res://level1/scripts/o4_level.gd" id="63"]
+
+[sub_resource type="PanoramaSkyMaterial" id="s1"]
+panorama = ExtResource("1")
+
+[sub_resource type="Sky" id="s2"]
+sky_material = SubResource("s1")
+radiance_size = 3
+
+[sub_resource type="Gradient" id="s3"]
+offsets = PackedFloat32Array(0, 0.18, 0.45, 0.75, 1)
+colors = PackedColorArray(0.004, 0.006, 0.012, 1, 0.150, 0.170, 0.204, 1, 0.430, 0.448, 0.466, 1, 0.765, 0.755, 0.735, 1, 1, 0.99, 0.965, 1)
+
+[sub_resource type="GradientTexture1D" id="s4"]
+gradient = SubResource("s3")
+
+[sub_resource type="Environment" id="s5"]
+background_mode = 2
+sky = SubResource("s2")
+ambient_light_source = 3
+ambient_light_energy = 0.5
+reflected_light_source = 2
+tonemap_mode = 4
+tonemap_exposure = 1.45
+tonemap_white = 8
+tonemap_agx_white = 11
+tonemap_agx_contrast = 1.5
+ssr_enabled = true
+ssr_max_steps = 96
+ssr_fade_in = 0.04
+ssr_fade_out = 2.2
+ssr_depth_tolerance = 0.35
+ssao_enabled = true
+ssao_radius = 1.3
+ssao_intensity = 2.6
+ssao_power = 1.7
+ssao_detail = 0.9
+ssao_light_affect = 0.34
+ssil_enabled = true
+ssil_radius = 4.5
+ssil_intensity = 1.5
+ssil_sharpness = 0.98
+ssil_normal_rejection = 1.0
+glow_enabled = true
+glow_intensity = 0.9
+glow_strength = 1
+glow_bloom = 0.02
+glow_blend_mode = 1
+glow_hdr_threshold = 1
+glow_hdr_scale = 2
+glow_normalized = false
+glow_hdr_luminance_cap = 14
+glow_levels/1 = 0
+glow_levels/2 = 0.25
+glow_levels/3 = 0.7
+glow_levels/4 = 1
+glow_levels/5 = 1
+glow_levels/6 = 0.8
+glow_levels/7 = 0.5
+fog_enabled = true
+fog_light_color = Color(0.17, 0.205, 0.255, 1)
+fog_light_energy = 0.46
+fog_density = 0.02
+fog_aerial_perspective = 0.1
+fog_sky_affect = 0.8
+fog_mode = 0
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.02
+volumetric_fog_albedo = Color(0.75, 0.80, 0.87, 1)
+volumetric_fog_length = 72
+volumetric_fog_detail_spread = 2
+volumetric_fog_ambient_inject = 0.05
+volumetric_fog_sky_affect = 0.5
+volumetric_fog_gi_inject = 0
+volumetric_fog_anisotropy = 0.6
+adjustment_enabled = true
+adjustment_contrast = 1.12
+adjustment_saturation = 0.80
+adjustment_brightness = 1
+adjustment_color_correction = SubResource("s4")
+background_energy_multiplier = 0.62
+
+[sub_resource type="BoxShape3D" id="s6"]
+size = Vector3(1.08, 2.08, 0.05)
+
+[sub_resource type="BoxShape3D" id="s7"]
+size = Vector3(0.93, 2.03, 0.05)
+
+[sub_resource type="BoxShape3D" id="s8"]
+size = Vector3(0.88, 2.03, 0.05)
+
+[sub_resource type="BoxShape3D" id="s9"]
+size = Vector3(0.93, 1.98, 0.05)
+
+[sub_resource type="BoxShape3D" id="s10"]
+size = Vector3(0.98, 2.03, 0.05)
+
+[sub_resource type="BoxShape3D" id="s11"]
+size = Vector3(1.18, 2.13, 0.05)
+
+[sub_resource type="BoxShape3D" id="s12"]
+size = Vector3(0.88, 2, 0.05)
+
+[sub_resource type="BoxShape3D" id="s13"]
+size = Vector3(1.18, 2.08, 0.05)
+
+[sub_resource type="BoxShape3D" id="s14"]
+size = Vector3(2.66, 1.3, 0.07)
+
+[sub_resource type="ParticleProcessMaterial" id="s15"]
+emission_shape = 3
+emission_box_extents = Vector3(11, 5, 11)
+direction = Vector3(0.35, -1, 0.18)
+spread = 16
+initial_velocity_min = 0.55
+initial_velocity_max = 1.15
+gravity = Vector3(0.03, -0.03, 0.02)
+turbulence_enabled = true
+turbulence_noise_strength = 0.55
+turbulence_noise_scale = 2.6
+turbulence_noise_speed = Vector3(0.1, 0, 0.06)
+turbulence_influence_min = 0.02
+turbulence_influence_max = 0.07
+scale_min = 0.009
+scale_max = 0.026
+
+[sub_resource type="ShaderMaterial" id="s16"]
+shader = ExtResource("61")
+
+[sub_resource type="QuadMesh" id="s17"]
+size = Vector2(1, 1)
+material = SubResource("s16")
+
+[node name="Level2" type="Node3D" groups=["powered", "level"]]
+script = ExtResource("63")
+earth = ""
+indoor = PackedFloat32Array(1020, 4.2, -1, 1042, 7.7, 13, 1020, 4.2, 28, 1036, 7.4, 37, 954, 4.25, 38, 972, 7.35, 46, 956, 4.3, -15, 980, 9.1, -1, 1005.6, 4.1, 45.6, 1009, 6.7, 49, 1011, 0.45, -42, 1019, 3.55, -33, 1002.5, 1.45, -141, 1010.5, 4.35, -135.5)
+sky_light = Color(0.056, 0.073, 0.098, 1)
+horizon_light = Color(0.040, 0.050, 0.064, 1)
+bounce = 0.35
+wet = 0
+snow = 1
+fog_outside = 0.020
+moon = 0.6
+fog_inside = 0.007
+fog_industrial = 0.044
+haze_outside = 0.019
+haze_inside = 0.003
+haze_industrial = 0.03
+industrial_from = -30
+industrial_to = -46
+ambient_outside = 0.42
+ambient_inside = 0.1
+
+[node name="Environment" type="WorldEnvironment" parent="."]
+environment = SubResource("s5")
+
+[node name="Zemlya" type="Node3D" parent="."]
+
+[node name="Doma" type="Node3D" parent="."]
+
+[node name="Ulica" type="Node3D" parent="."]
+
+[node name="Svet" type="Node3D" parent="."]
+
+[node name="Otrazheniya" type="Node3D" parent="."]
+
+[node name="Tuman" type="Node3D" parent="."]
+
+[node name="Doors" type="Node3D" parent="."]
+
+[node name="Events" type="Node3D" parent="."]
+
+[node name="Notes" type="Node3D" parent="."]
+
+[node name="Sound" type="Node3D" parent="."]
+
+[node name="Things" type="Node3D" parent="."]
+
+[node name="zemlya" parent="Zemlya" instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 0, 0)
+
+[node name="Les" parent="Zemlya" instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 0, 0)
+
+[node name="Collision" parent="." instance=ExtResource("4")]
+
+[node name="stolovaya" parent="Doma" instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 0, 0)
+
+[node name="Stol_zal" type="SpotLight3D" parent="Svet"]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 1030, 6.72, 9.5)
+script = ExtResource("6")
+light_color = Color(1, 0.76, 0.47, 1)
+light_energy = 5.5
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 9
+spot_attenuation = 1.15
+spot_angle = 66
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0.35
+flame = false
+halo = 0.9
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 90
+
+[node name="Stol_kuhnya" type="SpotLight3D" parent="Svet"]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 1038, 6.68, 2.2)
+script = ExtResource("6")
+light_color = Color(1, 0.8, 0.54, 1)
+light_energy = 5
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 8
+spot_attenuation = 1.15
+spot_angle = 68
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0.12
+flame = false
+halo = 0.8
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 70
+
+[node name="Stol_holod" type="SpotLight3D" parent="Svet"]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 1040, 6.98, 10.8)
+script = ExtResource("6")
+light_color = Color(0.7, 0.85, 1, 1)
+light_energy = 2.6
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 6
+spot_attenuation = 1.15
+spot_angle = 70
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0.5
+flame = false
+halo = 0.6
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 80
+
+[node name="Dver_stolovaya_vhod" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 1020.08, 4.3, 5.45)
+script = ExtResource("9")
+width = 1.1
+height = 2.1
+open_angle = 98
+start_angle = 0
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_stolovaya_vhod"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_stolovaya_vhod/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.55, 1.05, 0)
+shape = SubResource("s6")
+
+[node name="Model" parent="Doors/Dver_stolovaya_vhod/Leaf" instance=ExtResource("10")]
+
+[node name="Dver_stolovaya_kuhnya" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 1034, 4.3, 6)
+script = ExtResource("9")
+width = 0.95
+height = 2.05
+open_angle = 98
+start_angle = -55
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_stolovaya_kuhnya"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_stolovaya_kuhnya/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 1.025, 0)
+shape = SubResource("s7")
+
+[node name="Model" parent="Doors/Dver_stolovaya_kuhnya/Leaf" instance=ExtResource("11")]
+
+[node name="Dver_stolovaya_kladovka" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 1034, 4.3, 10.5)
+script = ExtResource("9")
+width = 0.9
+height = 2.05
+open_angle = 98
+start_angle = 0
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_stolovaya_kladovka"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_stolovaya_kladovka/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 1.025, 0)
+shape = SubResource("s8")
+
+[node name="Model" parent="Doors/Dver_stolovaya_kladovka/Leaf" instance=ExtResource("12")]
+
+[node name="Dver_stolovaya_zady" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 1041.92, 4.3, 2.5)
+script = ExtResource("9")
+width = 0.95
+height = 2.05
+open_angle = 98
+start_angle = 0
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_stolovaya_zady"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_stolovaya_zady/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 1.025, 0)
+shape = SubResource("s7")
+
+[node name="Model" parent="Doors/Dver_stolovaya_zady/Leaf" instance=ExtResource("13")]
+
+[node name="Dver_stolovaya_podsobka" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1035.2, 4.3, 8)
+script = ExtResource("9")
+width = 0.95
+height = 2.05
+open_angle = 98
+start_angle = -70
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_stolovaya_podsobka"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_stolovaya_podsobka/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 1.025, 0)
+shape = SubResource("s7")
+
+[node name="Model" parent="Doors/Dver_stolovaya_podsobka/Leaf" instance=ExtResource("14")]
+
+[node name="Dver_stolovaya_holod" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 1038, 4.3, 10.95)
+script = ExtResource("9")
+width = 0.95
+height = 2
+open_angle = 98
+start_angle = 0
+locked = false
+open_sound = ExtResource("15")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_stolovaya_holod"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_stolovaya_holod/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 1, 0)
+shape = SubResource("s9")
+
+[node name="Model" parent="Doors/Dver_stolovaya_holod/Leaf" instance=ExtResource("16")]
+
+[node name="medpunkt" parent="Doma" instance=ExtResource("17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 0, 0)
+
+[node name="Med_koridor" type="OmniLight3D" parent="Svet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1029.5, 6.85, 32.5)
+script = ExtResource("6")
+light_color = Color(0.86, 0.95, 1, 1)
+light_energy = 2.6
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+omni_range = 8.5
+omni_attenuation = 1.25
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0.55
+flame = false
+halo = 0.7
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 70
+
+[node name="Med_izolyator" type="OmniLight3D" parent="Svet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1033.5, 6.85, 35.4)
+script = ExtResource("6")
+light_color = Color(0.7, 0.86, 1, 1)
+light_energy = 1.5
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+omni_range = 6
+omni_attenuation = 1.25
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0.12
+flame = false
+halo = 0.6
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 60
+
+[node name="Med_stol" type="SpotLight3D" parent="Svet"]
+transform = Transform3D(-0.37139, -0.62409, 0.68744, 0, 0.7404, 0.67217, -0.92848, 0.24964, -0.27498, 1026.45, 5.44, 28.72)
+script = ExtResource("6")
+light_color = Color(1, 0.78, 0.46, 1)
+light_energy = 2.2
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 4.5
+spot_attenuation = 1.15
+spot_angle = 62
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0
+flame = false
+halo = 0.4
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 40
+
+[node name="Dver_medpunkt_vhod" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 1020.08, 4.3, 33)
+script = ExtResource("9")
+width = 1
+height = 2.05
+open_angle = 98
+start_angle = 0
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_medpunkt_vhod"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_medpunkt_vhod/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.025, 0)
+shape = SubResource("s10")
+
+[node name="Model" parent="Doors/Dver_medpunkt_vhod/Leaf" instance=ExtResource("18")]
+
+[node name="Dver_medpunkt_vrach" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1026, 4.3, 31.5)
+script = ExtResource("9")
+width = 0.9
+height = 2.05
+open_angle = 98
+start_angle = -35
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_medpunkt_vrach"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_medpunkt_vrach/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 1.025, 0)
+shape = SubResource("s8")
+
+[node name="Model" parent="Doors/Dver_medpunkt_vrach/Leaf" instance=ExtResource("19")]
+
+[node name="Dver_medpunkt_vanna" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1032.8, 4.3, 31.5)
+script = ExtResource("9")
+width = 0.9
+height = 2.05
+open_angle = 98
+start_angle = 0
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_medpunkt_vanna"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_medpunkt_vanna/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 1.025, 0)
+shape = SubResource("s8")
+
+[node name="Model" parent="Doors/Dver_medpunkt_vanna/Leaf" instance=ExtResource("20")]
+
+[node name="Dver_medpunkt_palata1" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 1024.9, 4.3, 33.5)
+script = ExtResource("9")
+width = 0.9
+height = 2.05
+open_angle = 98
+start_angle = 62
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_medpunkt_palata1"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_medpunkt_palata1/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 1.025, 0)
+shape = SubResource("s8")
+
+[node name="Model" parent="Doors/Dver_medpunkt_palata1/Leaf" instance=ExtResource("21")]
+
+[node name="Dver_medpunkt_palata2" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1027, 4.3, 33.5)
+script = ExtResource("9")
+width = 0.9
+height = 2.05
+open_angle = 98
+start_angle = 0
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_medpunkt_palata2"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_medpunkt_palata2/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 1.025, 0)
+shape = SubResource("s8")
+
+[node name="Model" parent="Doors/Dver_medpunkt_palata2/Leaf" instance=ExtResource("22")]
+
+[node name="Dver_medpunkt_izolyator" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1031.9, 4.3, 33.5)
+script = ExtResource("9")
+width = 0.9
+height = 2.05
+open_angle = 74
+start_angle = 0
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_medpunkt_izolyator"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_medpunkt_izolyator/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 1.025, 0)
+shape = SubResource("s8")
+
+[node name="Model" parent="Doors/Dver_medpunkt_izolyator/Leaf" instance=ExtResource("23")]
+
+[node name="korpus4" parent="Doma" instance=ExtResource("24")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 0, 0)
+
+[node name="Korpus_stol" type="SpotLight3D" parent="Svet"]
+transform = Transform3D(0.93633, 0.25192, -0.24459, 0, 0.69659, 0.71747, 0.35112, -0.67178, 0.65224, 954.55, 5.49, 43.4)
+script = ExtResource("6")
+light_color = Color(1, 0.74, 0.42, 1)
+light_energy = 2.4
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 5
+spot_attenuation = 1.15
+spot_angle = 64
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0
+flame = false
+halo = 0.4
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 40
+
+[node name="Korpus_veranda" type="SpotLight3D" parent="Svet"]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 970.5, 6.7, 42)
+script = ExtResource("6")
+light_color = Color(1, 0.74, 0.44, 1)
+light_energy = 2.6
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 6
+spot_attenuation = 1.15
+spot_angle = 70
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0.4
+flame = false
+halo = 0.7
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 60
+
+[node name="Dver_korpus4_vhod" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 971.92, 4.35, 41.55)
+script = ExtResource("9")
+width = 0.9
+height = 2.05
+open_angle = 98
+start_angle = 0
+locked = true
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_korpus4_vhod"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_korpus4_vhod/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 1.025, 0)
+shape = SubResource("s8")
+
+[node name="Model" parent="Doors/Dver_korpus4_vhod/Leaf" instance=ExtResource("25")]
+
+[node name="Dver_korpus4_spalnya" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 969, 4.35, 41.5)
+script = ExtResource("9")
+width = 1
+height = 2.05
+open_angle = 98
+start_angle = 0
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_korpus4_spalnya"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_korpus4_spalnya/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.025, 0)
+shape = SubResource("s10")
+
+[node name="Model" parent="Doors/Dver_korpus4_spalnya/Leaf" instance=ExtResource("26")]
+
+[node name="Dver_korpus4_sushilka" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 959, 4.35, 39.2)
+script = ExtResource("9")
+width = 0.9
+height = 2.05
+open_angle = 98
+start_angle = 48
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_korpus4_sushilka"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_korpus4_sushilka/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 1.025, 0)
+shape = SubResource("s8")
+
+[node name="Model" parent="Doors/Dver_korpus4_sushilka/Leaf" instance=ExtResource("27")]
+
+[node name="Dver_korpus4_vozhat" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 959, 4.35, 44.8)
+script = ExtResource("9")
+width = 0.9
+height = 2.05
+open_angle = 98
+start_angle = 0
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_korpus4_vozhat"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_korpus4_vozhat/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 1.025, 0)
+shape = SubResource("s8")
+
+[node name="Model" parent="Doors/Dver_korpus4_vozhat/Leaf" instance=ExtResource("28")]
+
+[node name="korpus3" parent="Doma" instance=ExtResource("29")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 0, 0)
+
+[node name="Korpus3_svet" type="OmniLight3D" parent="Svet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 962.6, 5.95, 30.55)
+script = ExtResource("6")
+light_color = Color(1, 0.7, 0.38, 1)
+light_energy = 1.5
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = false
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+omni_range = 6.5
+omni_attenuation = 1.25
+flicker = 0
+flame = false
+halo = 0
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 0
+
+[node name="klub" parent="Doma" instance=ExtResource("30")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 0, 0)
+
+[node name="Klub_foye" type="SpotLight3D" parent="Svet"]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 978, 7.72, -8)
+script = ExtResource("6")
+light_color = Color(1, 0.76, 0.46, 1)
+light_energy = 4
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 8
+spot_attenuation = 1.15
+spot_angle = 68
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0.25
+flame = false
+halo = 0.8
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 80
+
+[node name="Klub_radio" type="SpotLight3D" parent="Svet"]
+transform = Transform3D(-0.89838, 0.28609, -0.33326, 0, 0.75876, 0.65137, 0.43921, 0.58518, -0.68166, 956.58, 6.43, -11.95)
+script = ExtResource("6")
+light_color = Color(1, 0.74, 0.42, 1)
+light_energy = 2.6
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 5.5
+spot_attenuation = 1.15
+spot_angle = 66
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0
+flame = false
+halo = 0.4
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 40
+
+[node name="Dver_klub_vhod" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 979.9, 4.4, -8.6)
+script = ExtResource("9")
+width = 1.2
+height = 2.15
+open_angle = 98
+start_angle = 0
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_klub_vhod"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_klub_vhod/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 1.075, 0)
+shape = SubResource("s11")
+
+[node name="Model" parent="Doors/Dver_klub_vhod/Leaf" instance=ExtResource("31")]
+
+[node name="Dver_klub_zal" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 976, 4.4, -7.4)
+script = ExtResource("9")
+width = 1.2
+height = 2.15
+open_angle = 98
+start_angle = 0
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_klub_zal"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_klub_zal/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 1.075, 0)
+shape = SubResource("s11")
+
+[node name="Model" parent="Doors/Dver_klub_zal/Leaf" instance=ExtResource("32")]
+
+[node name="Dver_klub_radiouzel" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 961, 5.3, -11.6)
+script = ExtResource("9")
+width = 0.95
+height = 2.05
+open_angle = 98
+start_angle = 0
+locked = false
+open_sound = ExtResource("15")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_klub_radiouzel"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_klub_radiouzel/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 1.025, 0)
+shape = SubResource("s7")
+
+[node name="Model" parent="Doors/Dver_klub_radiouzel/Leaf" instance=ExtResource("33")]
+
+[node name="Dver_klub_kostyum" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 961, 5.3, -4.6)
+script = ExtResource("9")
+width = 0.95
+height = 2.05
+open_angle = 98
+start_angle = 0
+locked = true
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_klub_kostyum"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_klub_kostyum/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 1.025, 0)
+shape = SubResource("s7")
+
+[node name="Model" parent="Doors/Dver_klub_kostyum/Leaf" instance=ExtResource("34")]
+
+[node name="storozhka" parent="Doma" instance=ExtResource("35")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 0, 0)
+
+[node name="Storozhka" type="SpotLight3D" parent="Svet"]
+transform = Transform3D(-0.72759, -0.45119, 0.51676, 0, 0.75328, 0.6577, -0.68601, 0.47853, -0.54808, 1007.63, 5.32, 46.1)
+script = ExtResource("6")
+light_color = Color(1, 0.72, 0.4, 1)
+light_energy = 2.8
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 5.5
+spot_attenuation = 1.15
+spot_angle = 66
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0
+flame = false
+halo = 0.5
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 40
+
+[node name="Storozhka_pech" type="OmniLight3D" parent="Svet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1008.25, 4.56, 48.4)
+script = ExtResource("6")
+light_color = Color(1, 0.36, 0.1, 1)
+light_energy = 1.1
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = false
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+omni_range = 3.6
+omni_attenuation = 1.25
+flicker = 0
+flame = true
+halo = 0
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 0
+
+[node name="Dver_storozhka_vhod" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 1005.665, 4.2, 47.6)
+script = ExtResource("9")
+width = 0.9
+height = 2.02
+open_angle = 98
+start_angle = -28
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_storozhka_vhod"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_storozhka_vhod/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 1.01, 0)
+shape = SubResource("s12")
+
+[node name="Model" parent="Doors/Dver_storozhka_vhod/Leaf" instance=ExtResource("36")]
+
+[node name="elling" parent="Doma" instance=ExtResource("37")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 0, 0)
+
+[node name="Dver_elling_vhod" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 1011.05, 0.55, -38.1)
+script = ExtResource("9")
+width = 1.2
+height = 2.1
+open_angle = 98
+start_angle = 0
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_elling_vhod"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_elling_vhod/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 1.05, 0)
+shape = SubResource("s13")
+
+[node name="Model" parent="Doors/Dver_elling_vhod/Leaf" instance=ExtResource("38")]
+
+[node name="stanciya" parent="Doma" instance=ExtResource("39")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 0, 0)
+
+[node name="Stanciya_stol" type="SpotLight3D" parent="Svet"]
+transform = Transform3D(-0.848, 0.35245, -0.39583, 0, 0.74685, 0.66499, 0.53, 0.56391, -0.63333, 1003.25, 2.67, -139.1)
+script = ExtResource("6")
+light_color = Color(1, 0.74, 0.42, 1)
+light_energy = 2.8
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 6
+spot_attenuation = 1.15
+spot_angle = 66
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0
+flame = false
+halo = 0.5
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 40
+
+[node name="Stanciya_pech" type="OmniLight3D" parent="Svet"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1009.4, 1.91, -136.3)
+script = ExtResource("6")
+light_color = Color(1, 0.36, 0.1, 1)
+light_energy = 1.6
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = false
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 55
+distance_fade_length = 12
+distance_fade_shadow = 34
+omni_range = 4.5
+omni_attenuation = 1.25
+flicker = 0
+flame = true
+halo = 0
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 0
+
+[node name="Dver_stanciya_vhod" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1005.5, 1.55, -135.58)
+script = ExtResource("9")
+width = 0.95
+height = 2.05
+open_angle = 98
+start_angle = 0
+locked = false
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_stanciya_vhod"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_stanciya_vhod/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 1.025, 0)
+shape = SubResource("s7")
+
+[node name="Model" parent="Doors/Dver_stanciya_vhod/Leaf" instance=ExtResource("40")]
+
+[node name="Dver_stanciya_dom" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1008.3, 1.55, -140.92)
+script = ExtResource("9")
+width = 0.95
+height = 2.05
+open_angle = 98
+start_angle = 0
+locked = true
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_stanciya_dom"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_stanciya_dom/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.475, 1.025, 0)
+shape = SubResource("s7")
+
+[node name="Model" parent="Doors/Dver_stanciya_dom/Leaf" instance=ExtResource("41")]
+
+[node name="Dver_bereg_kalitka" type="Node3D" parent="Doors" groups=["doors"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1002.65, 3.86061, -16.5)
+script = ExtResource("9")
+width = 2.7
+height = 1.32
+open_angle = 76
+start_angle = 0
+locked = true
+open_sound = ExtResource("7")
+locked_sound = ExtResource("8")
+
+[node name="Leaf" type="AnimatableBody3D" parent="Doors/Dver_bereg_kalitka"]
+sync_to_physics = false
+
+[node name="col" type="CollisionShape3D" parent="Doors/Dver_bereg_kalitka/Leaf"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 0.66, 0)
+shape = SubResource("s14")
+
+[node name="Model" parent="Doors/Dver_bereg_kalitka/Leaf" instance=ExtResource("42")]
+
+[node name="ulica" parent="Ulica" instance=ExtResource("43")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 0, 0)
+
+[node name="ognyki" parent="Ulica" instance=ExtResource("44")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 0, 0)
+
+[node name="Fonar_Vorota" type="SpotLight3D" parent="Svet" groups=["fonar"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 1002.41665, 8.35636, 52.11)
+script = ExtResource("6")
+light_color = Color(1, 0.72, 0.42, 1)
+light_energy = 8.7
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 90
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 13
+spot_attenuation = 1.15
+spot_angle = 70
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0.15
+flame = false
+halo = 1.5
+beam = 0.3
+beam_length = 5
+beam_angle = 36
+motes = 120
+
+[node name="Fonar_Alleya_1" type="SpotLight3D" parent="Svet" groups=["fonar"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 998.27, 8.29494, 36.2)
+script = ExtResource("6")
+light_color = Color(1, 0.74, 0.46, 1)
+light_energy = 7.5
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 90
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 13
+spot_attenuation = 1.15
+spot_angle = 70
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0
+flame = false
+halo = 1.5
+beam = 0.3
+beam_length = 5
+beam_angle = 36
+motes = 120
+
+[node name="Fonar_Alleya_2" type="SpotLight3D" parent="Svet" groups=["fonar"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 1001.73, 9.17959, 22.6)
+script = ExtResource("6")
+light_color = Color(1, 0.74, 0.46, 1)
+light_energy = 7
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 90
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 13
+spot_attenuation = 1.15
+spot_angle = 70
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0.6
+flame = false
+halo = 1.5
+beam = 0.3
+beam_length = 5
+beam_angle = 36
+motes = 120
+
+[node name="Fonar_Ploshad_1" type="SpotLight3D" parent="Svet" groups=["fonar"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 992.18137, 8.41854, 12.74436)
+script = ExtResource("6")
+light_color = Color(1, 0.72, 0.42, 1)
+light_energy = 8.7
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 90
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 13
+spot_attenuation = 1.15
+spot_angle = 70
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0
+flame = false
+halo = 1.5
+beam = 0.3
+beam_length = 5
+beam_angle = 36
+motes = 120
+
+[node name="Fonar_Ploshad_2" type="SpotLight3D" parent="Svet" groups=["fonar"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 1008.34436, 9.13346, 1.98137)
+script = ExtResource("6")
+light_color = Color(1, 0.74, 0.46, 1)
+light_energy = 8.1
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 90
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 13
+spot_attenuation = 1.15
+spot_angle = 70
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0.1
+flame = false
+halo = 1.5
+beam = 0.3
+beam_length = 5
+beam_angle = 36
+motes = 120
+
+[node name="Fonar_Stol" type="SpotLight3D" parent="Svet" groups=["fonar"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 1014.25114, 8.44394, 7.24151)
+script = ExtResource("6")
+light_color = Color(1, 0.76, 0.5, 1)
+light_energy = 7
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 90
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 13
+spot_attenuation = 1.15
+spot_angle = 70
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0.25
+flame = false
+halo = 1.5
+beam = 0.3
+beam_length = 5
+beam_angle = 36
+motes = 120
+
+[node name="Fonar_Med" type="SpotLight3D" parent="Svet" groups=["fonar"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 1014.45114, 8.45089, 31.15849)
+script = ExtResource("6")
+light_color = Color(0.8, 0.92, 1, 1)
+light_energy = 6.4
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 90
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 13
+spot_attenuation = 1.15
+spot_angle = 70
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0.5
+flame = false
+halo = 1.5
+beam = 0.3
+beam_length = 5
+beam_angle = 36
+motes = 120
+
+[node name="Fonar_Korpusa" type="SpotLight3D" parent="Svet" groups=["fonar"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 982.81495, 8.5015, 40.06446)
+script = ExtResource("6")
+light_color = Color(1, 0.74, 0.46, 1)
+light_energy = 7
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 90
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 13
+spot_attenuation = 1.15
+spot_angle = 70
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0
+flame = false
+halo = 1.5
+beam = 0.3
+beam_length = 5
+beam_angle = 36
+motes = 120
+
+[node name="Fonar_Klub" type="SpotLight3D" parent="Svet" groups=["fonar"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 985.91, 8.46852, -7.48335)
+script = ExtResource("6")
+light_color = Color(1, 0.74, 0.46, 1)
+light_energy = 7.5
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 90
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 13
+spot_attenuation = 1.15
+spot_angle = 70
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0
+flame = false
+halo = 1.5
+beam = 0.3
+beam_length = 5
+beam_angle = 36
+motes = 120
+
+[node name="Fonar_Bereg" type="SpotLight3D" parent="Svet" groups=["fonar"]]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 1004.58, 8.53998, -13.6)
+script = ExtResource("6")
+light_color = Color(0.84, 0.94, 1, 1)
+light_energy = 7
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.6
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 90
+distance_fade_length = 12
+distance_fade_shadow = 34
+spot_range = 13
+spot_attenuation = 1.15
+spot_angle = 70
+spot_angle_attenuation = 1.6
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0.35
+flame = false
+halo = 1.5
+beam = 0.3
+beam_length = 5
+beam_angle = 36
+motes = 120
+
+[node name="Mayak" type="OmniLight3D" parent="Svet" groups=["mayak"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1013.2, 12.15661, -136.4)
+script = ExtResource("6")
+light_color = Color(1, 0.1, 0.06, 1)
+light_energy = 26
+light_size = 0.04
+light_specular = 0.6
+shadow_enabled = true
+light_volumetric_fog_energy = 1.7
+light_bake_mode = 0
+distance_fade_enabled = true
+distance_fade_begin = 400
+distance_fade_length = 12
+distance_fade_shadow = 34
+omni_range = 38
+omni_attenuation = 1.25
+shadow_bias = 0.03
+shadow_normal_bias = 1.2
+flicker = 0
+flame = false
+halo = 7
+beam = 0
+beam_length = 6
+beam_angle = 36
+motes = 0
+
+[node name="Elka" parent="Ulica" instance=ExtResource("45")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1000, 3.93273, 7)
+
+[node name="Statui" type="Node3D" parent="Ulica"]
+
+[node name="Snegoviki" type="Node3D" parent="Ulica"]
+
+[node name="idyot" parent="Ulica/Statui" instance=ExtResource("46")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 995.8, 4.7358, 45)
+
+[node name="oglyanulsya" parent="Ulica/Statui" instance=ExtResource("47")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 1004.2, 4.65481, 43.2)
+
+[node name="zakryl_lico" parent="Ulica/Statui" instance=ExtResource("48")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 995.8, 4.71995, 40)
+
+[node name="protyanul_ruku" parent="Ulica/Statui" instance=ExtResource("49")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 1004.2, 4.74642, 38.4)
+
+[node name="bezhit" parent="Ulica/Statui" instance=ExtResource("50")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 995.8, 4.70851, 31.6)
+
+[node name="slushaet" parent="Ulica/Statui" instance=ExtResource("51")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 1004.2, 4.80892, 35)
+
+[node name="sidit" parent="Ulica/Statui" instance=ExtResource("52")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 995.8, 4.68808, 26.6)
+
+[node name="provalilsya" parent="Ulica/Statui" instance=ExtResource("53")]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 1004.2, 4.71195, 26.4)
+
+[node name="snegovik_0" parent="Ulica/Snegoviki" instance=ExtResource("54")]
+transform = Transform3D(0.98007, 0, 0.19867, 0, 1, 0, -0.19867, 0, 0.98007, 1000.85428, 3.81156, 11.21429)
+
+[node name="snegovik_1" parent="Ulica/Snegoviki" instance=ExtResource("55")]
+transform = Transform3D(0.62307, 0, 0.78216, 0, 1, 0, -0.78216, 0, 0.62307, 1003.36331, 3.93951, 9.67921)
+
+[node name="snegovik_2" parent="Ulica/Snegoviki" instance=ExtResource("56")]
+transform = Transform3D(-0.02546, 0, 0.99968, 0, 1, 0, -0.99968, 0, -0.02546, 1004.29861, 3.98021, 6.8905)
+
+[node name="snegovik_3" parent="Ulica/Snegoviki" instance=ExtResource("54")]
+transform = Transform3D(-0.66209, 0, 0.74943, 0, 1, 0, -0.74943, 0, -0.66209, 1003.22254, 3.97784, 4.15303)
+
+[node name="snegovik_4" parent="Ulica/Snegoviki" instance=ExtResource("55")]
+transform = Transform3D(-0.98891, 0, 0.14851, 0, 1, 0, -0.14851, 0, -0.98891, 1000.63861, 3.94721, 2.74769)
+
+[node name="snegovik_5" parent="Ulica/Snegoviki" instance=ExtResource("56")]
+transform = Transform3D(-0.85301, 0, -0.52189, 0, 1, 0, 0.52189, 0, -0.85301, 997.75587, 3.95934, 3.33205)
+
+[node name="snegovik_6" parent="Ulica/Snegoviki" instance=ExtResource("54")]
+transform = Transform3D(-0.31798, 0, -0.9481, 0, 1, 0, 0.9481, 0, -0.31798, 995.92318, 3.98615, 5.63268)
+
+[node name="snegovik_7" parent="Ulica/Snegoviki" instance=ExtResource("55")]
+transform = Transform3D(0.36584, 0, -0.93068, 0, 1, 0, 0.93068, 0, 0.36584, 995.99808, 3.99746, 8.5731)
+
+[node name="snegovik_8" parent="Ulica/Snegoviki" instance=ExtResource("56")]
+transform = Transform3D(0.87848, 0, -0.47779, 0, 1, 0, 0.47779, 0, 0.87848, 997.94552, 3.90685, 10.77745)
+
+[node name="valezhnik" parent="Ulica" instance=ExtResource("57")]
+transform = Transform3D(0.76604, 0, 0.64279, 0, 1, 0, -0.64279, 0, 0.76604, 990.5, 4.22584, 60)
+
+[node name="valezhnik_2" parent="Ulica" instance=ExtResource("57")]
+transform = Transform3D(-0.84572, 0, -0.30782, 0, 0.9, 0, 0.30782, 0, -0.84572, 1024, 5.55178, 98)
+
+[node name="valezhnik_3" parent="Ulica" instance=ExtResource("57")]
+transform = Transform3D(-0.19101, 0, 1.08329, 0, 1.1, 0, -1.08329, 0, -0.19101, 1013, 4.65946, 68)
+
+[node name="Player" parent="." instance=ExtResource("58") groups=["player"]]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 1048, 1.2, 96.2)
+
+[node name="Film" type="CanvasLayer" parent="."]
+script = ExtResource("59")
+vignette = 0.52
+
+[node name="Hud" type="CanvasLayer" parent="."]
+script = ExtResource("60")
+
+[node name="Rain" type="GPUParticles3D" parent="."]
+amount = 5200
+lifetime = 11
+preprocess = 11
+visibility_aabb = AABB(-13, -14, -13, 26, 24, 26)
+process_material = SubResource("s15")
+cast_shadow = 0
+draw_pass_1 = SubResource("s17")
+
+[node name="Game" parent="." instance=ExtResource("62")]

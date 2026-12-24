@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://level2/shaders/hvoya.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://level2/textures/hvoya.png" id="2"]
+[ext_resource type="Texture2D" path="res://level2/textures/hvoya_sneg.png" id="3"]
+[ext_resource type="CompressedTexture3D" path="res://level1/map/gi_sky.png" id="4"]
+[ext_resource type="CompressedTexture3D" path="res://level1/map/gi_lamp.png" id="5"]
+
+[resource]
+resource_name = "hvoya"
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/leaf_tex = ExtResource("2")
+shader_parameter/snow_tex = ExtResource("3")
+shader_parameter/gi_sky = ExtResource("4")
+shader_parameter/gi_lamp = ExtResource("5")

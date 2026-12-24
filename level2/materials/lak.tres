@@ -1,0 +1,30 @@
+[gd_resource type="ShaderMaterial" load_steps=8 format=3]
+
+[ext_resource type="Shader" path="res://level1/shaders/surface.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://level1/textures/wood_a.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://level1/textures/wood_n.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://level1/textures/wood_o.jpg" id="4"]
+[ext_resource type="Texture2D" path="res://level1/textures/peel.png" id="5"]
+[ext_resource type="CompressedTexture3D" path="res://level1/map/gi_sky.png" id="6"]
+[ext_resource type="CompressedTexture3D" path="res://level1/map/gi_lamp.png" id="7"]
+
+[resource]
+resource_name = "lak"
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/albedo_tex = ExtResource("2")
+shader_parameter/normal_tex = ExtResource("3")
+shader_parameter/orh_tex = ExtResource("4")
+shader_parameter/peel_tex = ExtResource("5")
+shader_parameter/gi_sky = ExtResource("6")
+shader_parameter/gi_lamp = ExtResource("7")
+shader_parameter/painted = true
+shader_parameter/paint_color = Color(0.2, 0.1, 0.055, 1)
+shader_parameter/paint_loss = 0.05
+shader_parameter/paint_rough = 0.16
+shader_parameter/tile = Vector2(1.4, 1.4)
+shader_parameter/normal_depth = 0.4
+shader_parameter/gain = 0.72
+shader_parameter/saturation = 0.75
+shader_parameter/porosity = 0.6
+shader_parameter/relief_depth = 0.0

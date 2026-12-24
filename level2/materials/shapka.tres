@@ -1,0 +1,23 @@
+[gd_resource type="ShaderMaterial" load_steps=9 format=3]
+
+[ext_resource type="Shader" path="res://level2/shaders/snow.gdshader" id="1"]
+[ext_resource type="Texture2D" path="res://level2/textures/pusto.png" id="2"]
+[ext_resource type="Texture2D" path="res://level2/textures/sneg.png" id="3"]
+[ext_resource type="Texture2D" path="res://level2/textures/sled.png" id="4"]
+[ext_resource type="Texture2D" path="res://level1/textures/needles_a.jpg" id="5"]
+[ext_resource type="Texture2D" path="res://level1/textures/noise.png" id="6"]
+[ext_resource type="CompressedTexture3D" path="res://level1/map/gi_sky.png" id="7"]
+[ext_resource type="CompressedTexture3D" path="res://level1/map/gi_lamp.png" id="8"]
+
+[resource]
+resource_name = "shapka"
+render_priority = 0
+shader = ExtResource("1")
+shader_parameter/map_tex = ExtResource("2")
+shader_parameter/grain_tex = ExtResource("3")
+shader_parameter/tread_tex = ExtResource("4")
+shader_parameter/litter_tex = ExtResource("5")
+shader_parameter/noise_tex = ExtResource("6")
+shader_parameter/gi_sky = ExtResource("7")
+shader_parameter/gi_lamp = ExtResource("8")
+shader_parameter/area = Vector4(0, 0, 4000, 4000)
